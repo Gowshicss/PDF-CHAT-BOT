@@ -6,14 +6,14 @@ A full-stack PDF Chatbot application that uses Retrieval-Augmented Generation (R
 
 ```
 pdf-chatbot/
-��� backend/          # FastAPI backend server
-�   ��� main.py       # Application entry point
-�   ��� requirements.txt
-��� frontend/         # React (Vite) frontend
-��� data/             # Storage for uploaded PDFs and processed data
-��� .env.example      # Environment variable template
-��� .gitignore
-��� README.md
+├── backend/          # FastAPI backend server
+│   ├── main.py       # Application entry point
+│   └── requirements.txt
+├── frontend/         # React (Vite) frontend
+├── data/             # Storage for uploaded PDFs and processed data
+├── .env.example      # Environment variable template
+├── .gitignore
+└── README.md
 ```
 
 ## Getting Started
@@ -62,3 +62,4 @@ cp .env.example .env
 - **Frontend:** React, Vite
 - **AI/ML:** Hugging Face
 - **Vector DB:** Chroma Cloud
+
